@@ -4,8 +4,7 @@ You can use selenium with py to do some automatic work
 
 for exemple:
 
-'''py
-
+```py
 import os
 import random
 from selenium import webdriver
@@ -68,5 +67,4 @@ def run(i: int):
 
 
 run(10)
-
-'''
+```
