@@ -1,8 +1,6 @@
-Welcome to the RM-labeling-tool wiki!
+你可以借用*selenium*通过js来控制网页，来达到自动批量、尽可能多样化地获取数据集
 
-You can use selenium with py to do some automatic work
-
-for exemple:
+这里给出一个例子（即仓库下/Tool/pycontroller/main.py）:
 
 ```py
 import os
