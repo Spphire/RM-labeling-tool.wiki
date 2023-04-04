@@ -16,7 +16,7 @@
 
 # Unity-WebGl
 
-6.jslib来允许unity调用网页功能，比如下载、获取上传文件的url等
+6.jslib来允许unity调用网页功能，比如下载、获取上传文件的url等[Document](https://docs.unity3d.com/cn/2021.3/Manual/webgl-interactingwithbrowserscripting.html)
 
 # Web(Github-Page)
 
@@ -26,6 +26,6 @@
 
 # Selenium(py)
 
-9.通过执行js调用unity-webgl函数，unity实例名.SendMessage()
+9.通过执行js调用unity-webgl函数，unity实例名.SendMessage()[Document](https://docs.unity3d.com/cn/2021.3/Manual/webgl-interactingwithbrowserscripting.html)
 
 10.上传本地文件到网页元素Input，生成url->jslib->unity中下载获取
