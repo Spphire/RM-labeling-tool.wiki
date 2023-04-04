@@ -8,7 +8,7 @@
 
 3.射线检测，模拟关键点是否可见
 
-4.外轮廓高光ouline（后处理法），URP可编辑渲染管线脚本
+4.外轮廓高光ouline（后处理法），URP可编辑渲染管线脚本[tutorial](https://www.youtube.com/watch?v=VpIIFdwTKyQ&t=7s)
 
 # Blender
 
