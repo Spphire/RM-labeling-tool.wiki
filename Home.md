@@ -26,6 +26,6 @@
 
 # Selenium(py)
 
-9.通过执行js调用unity-webgl函数
+9.通过执行js调用unity-webgl函数，unity实例名.SendMessage()
 
 10.上传本地文件到网页元素Input，生成url->jslib->unity中下载获取
