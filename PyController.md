@@ -68,3 +68,22 @@ def run(i: int):
 
 run(10)
 ```
+
+在run函数里修改你想要的流程
+
+```python
+browser.execute_script("myGameInstance.SendMessage('GameController','CaptureContinue',0)")
+```
+随机角度并拍照一次
+
+```python
+browser.execute_script("myGameInstance.SendMessage('GameController','SetVisibleMap',0)")
+```
+使除能量机关面板外的不可见，其中修改0为1即为使其可见。这里可以用随机处理
+
+```python
+e.send_keys(os.path.join(background_path, random.choice(bk_paths)))
+jscm = "myGameInstance.SendMessage('ImgTemp', 'FileSelected', URL.createObjectURL(document.getElementById('Temp').files[0]));"
+browser.execute_script(jscm)
+```
+第一句send_keys内加入你本地背景图片地址，最终上传到标注工具中
