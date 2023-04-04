@@ -71,6 +71,8 @@ run(10)
 
 在run函数里修改你想要的流程
 
+#
+
 ```python
 browser.execute_script("myGameInstance.SendMessage('GameController','CaptureContinue',0)")
 ```
