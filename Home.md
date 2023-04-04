@@ -16,7 +16,7 @@
 
 # Unity-WebGl
 
-6.jslib来允许unity调用网页功能，比如下载、获取上传文件的url等[Document](https://docs.unity3d.com/cn/2021.3/Manual/webgl-interactingwithbrowserscripting.html)
+6.jslib来允许unity调用网页功能，比如下载、获取上传文件的url等[用户上传文件到unity](https://forum.unity.com/threads/how-do-i-let-the-user-load-an-image-from-their-harddrive-into-a-webgl-app.380985/)[Document](https://docs.unity3d.com/cn/2021.3/Manual/webgl-interactingwithbrowserscripting.html)
 
 # Web(Github-Page)
 
