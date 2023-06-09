@@ -67,9 +67,19 @@ def run(i: int):
 run(10)
 ```
 
-在run函数里修改你想要的流程
+# python tips
+
+在字符串中夹杂变量
+```python
+a=1
+b=2
+c=3
+string=f'a={a},b={b},c={c}'
+```
 
 # 以下是你可能需要知道的函数
+
+用来在run函数里修改你想要的流程
 
 ```python
 browser.execute_script("myGameInstance.SendMessage('GameController', 'CaptureContinue',0)")
