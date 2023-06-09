@@ -72,15 +72,31 @@ run(10)
 # 以下是你可能需要知道的函数
 
 ```python
-browser.execute_script("myGameInstance.SendMessage('GameController','CaptureContinue',0)")
+browser.execute_script("myGameInstance.SendMessage('GameController', 'CaptureContinue',0)")
 ```
 随机角度并拍照一次
+
+建议执行这个指令之前，用sleep暂停一小会主程序，等待unity设置完你自定义的设置(如颜色、背景...)
 
 #
 #
 
 ```python
-browser.execute_script("myGameInstance.SendMessage('GameController','SetVisibleMap',0)")
+browser.execute_script("myGameInstance.SendMessage('GameController', 'SetColor', 'r_50_50_50_1')")
+```
+设置颜色，参数为字符串'r_50_50_50_1'，其中包含四个部分(以下划线分割)
+
+第一个r或者b，指定执行目标红蓝方；
+
+二三四对应rgb，范围0~255；
+
+最后一个是光强，默认为5;
+
+#
+#
+
+```python
+browser.execute_script("myGameInstance.SendMessage('GameController', 'SetVisibleMap', 0)")
 ```
 使除能量机关面板外的不可见，其中修改0为1即为使其可见。这里可以用随机处理
 
